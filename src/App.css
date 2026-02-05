@@ -1634,7 +1634,7 @@ section:last-of-type::after {
 }
 
 .green-avatar {
-  background: url(profile.png);
+  background: url(./assets/profile.png);
   background-size: cover;
   border-color: var(--green-accent) !important;
   box-shadow: var(--shadow-xl), 0 0 40px var(--green-glow) !important;
